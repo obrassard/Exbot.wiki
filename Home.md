@@ -4,4 +4,4 @@ Here you can share your projects with other users of the *Exbot* class. For that
 💡**Tips**: Include the code of your project will make it even more interesting... 
 
 ## Featured projects
-* 
+*Coming Soon*
